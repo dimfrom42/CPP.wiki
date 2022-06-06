@@ -1,4 +1,3 @@
-<details>
 ## [CPP00]
 ### ex00 Megaphone
 실행시 받은 인자중 소문자를 대문자로 바꿔서 출력하는 프로그램을 만들어라</br>
@@ -36,7 +35,8 @@ The program only accepts ADD, SEARCH, EXIT
 contact 정보를 저장할 때 띄어쓰기가 있어도 전체 인풋 값이 잘 저장되어야 하기 때문에 getline이용</br>
 * ERROR : 공백이 모두 저장됨
     => 첫번째 파라미터에 std::cin >> std::ws로 앞의 공백을 모두 스킵해줌
-</details>
+
+
 ## [CPP01]
 ### ex00 BraiiiiiiinnnzzzZ
 zombie class를 만들고 생성자와 소멸자가 호출되는 떄를 알 수 있게 알맞은 출력물을 넣는다. 그 후 정적할당으로 zombie를 생성시키는 함수 하나, new 를 사용해서 동적할당으로 zombie를 생성하는 함수를 하나 만들어서 각각 zombie들의 생성, 소멸 타이밍을 확인한다. 정적할당은 해당 함수를 벗어날 때 소멸되나 동적할당으로 생성한 좀비는 직접 delete를 해줘야 소멸이 됨</br>
@@ -74,6 +74,7 @@ replace가 금지되어 있기 때문에 find와 substr을 이용해서 매번 �
 처음으로 swtich문을 써도 된다고 허가가 떨어진 과제 </br>
 위의 ex05번과 이어서 주어진 경고레벨 이상의 경고문을 모두 출력하는 프로그램을 만드는 것
 
+
 ## [CPP02] </br>이 과제부터 모든 클래스가 Orthodox Canonical Form(Default constructor, Copy constructor, Copy assignment operator, Destructor)을 갖추고 있어야 한다
 ### ex00 My First Class in Orthodox Canonical Form
 Orthodox canonicla form에 맞춰서 클래스를 만들어봄
@@ -91,6 +92,7 @@ int는 bit shift로 구현 가능하나 float은 쉬프트 연산이 불가하�
 위에서 구현한 Fixed 클래스에 >, <, >=, <=, ==, !=, +, -, \*, /, 전위증감, 후위증감 연산자 오버로딩과 min, max함수 구현</br>
 전위증감연산자는 값을 증가시킨 후 클래스 자체를 리턴하면 되지만 후위증감연산자는 클래스 자체의 값은 증가되나 리턴되는 값은 증가되기 전 값을 복사해둔 클래스인 tmp를 반환한다.
 
+
 ## [CPP03]
 ### ex00 Aaaaand... OPEN!
 공격형 게임 캐릭터를 만들고 ex00에서 만든 클래스를 베이스로 ex01과 ex02에서 상속받아서 새로운 클래스를 만들며 상속에 대해 알아보는 과제
@@ -104,6 +106,7 @@ ClapTrap을 private으로 상속받아서 체력과 에너지 포인트가 다�
 
 ### ex02 Repetitive work
 ex01번과 비슷하다. ClapTrap을 상속받는 FragTrap 만들기
+
 
 ## [CPP04] 
 ### ex00 Polymorphism
@@ -122,6 +125,7 @@ std::string 배열 100개인 idea를 가지고 있는 Brain 클래스를 만들�
 ### ex02 Abstract class
 Animal class should not be instantiable => Animal을 추상 클래스(Abstract class)로 만들기</br>
 virtual function 프로토타입에 "= 0" 이 붙은 형태를 순수가상함수(pure virtual function)이라고 한다. 함수 정의는 이루어지지 않고 함수 선언만 된 것이라고 볼 수 있는데 자식 클래스에서 반드시 오버라이딩 해야하는 함수이다. 이런 순수가상함수가 하나라도 있다면 이 클래스는 추상클래스라고 한다. 이 클래스는 객체로 만들지 못하고 상속에서만 쓰일 수 있다.
+
 
 ## [CPP05]
 ex00부터 ex03까지 bureaucrat(공무원..?이라 칭함), Form(서류)-(파생서류들: Shrubbery, Robotomy, Presidential), Intern(인턴)을 각각 class로 만들어서 사용함</br>
@@ -142,6 +146,7 @@ ex01번의 signForm 함수와 같이 실행 함수도 추가한다 공무원 클
   
 ### ex03 At least this beats coffee-making
 인턴 만들기. form type 이름(위의 shrubbery.., robotomy.., presidential..)을 인자로 받아서 makeForm을 한다
+
 
 ## [CPP06]
 ### ex00 Conversion of scalar types
@@ -198,6 +203,7 @@ intptr_t, uintptr_t 포인터의 주소를 저장하는데 사용됨. 시스템 
 ### ex02 Identify real type
 dynamic_cast를 이용해보는 과제. 안전한 다운캐스팅용. 부모 클래스의 포인터에서 자식 클래스의 포인터로 다운캐스팅해주는 연산자. 실제로 부모클래스 포인터가 무엇을 가리키고있는지를 보고 같은 타입으로 다운캐스팅 할 경우에만 변환이 성공적으로 이루어짐. 성공시 new_type의 value를 리턴한다. 포인터로의 변환 실패시 NULL을 리턴하며 참조자로의 변환이 실패할 경우 exception을 throw한다(참조자에는 NULL이 들어갈 수 없기 때문에).
 
+
 ## [CPP07]
 ### ex00 Start with a few functions
 템플릿 등장</br>
@@ -208,6 +214,7 @@ c++에서는 자료형에 따라 함수 오버로딩이 가능하지만 매번 �
 함수 템플릿에 배열과 함수포인터를 인자로 받아서 배열을 하나씩 돌며 함수 실행시켜보는 Iter함수 만들기
 ### ex02 Array
 클래스 템플릿 만들기 멤버변수로 배열을 가지고 있고 []오퍼레이터를 오버로딩 해줘서 클래스에서 []로 해당하는 배열의 인덱스에 접근 가능하게 만들기
+
 
 ## [CPP08]
 ### ex00 Easy find
