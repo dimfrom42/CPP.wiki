@@ -1,4 +1,4 @@
-
+<details>
 ## [CPP00]
 ### ex00 Megaphone
 실행시 받은 인자중 소문자를 대문자로 바꿔서 출력하는 프로그램을 만들어라</br>
@@ -36,7 +36,7 @@ The program only accepts ADD, SEARCH, EXIT
 contact 정보를 저장할 때 띄어쓰기가 있어도 전체 인풋 값이 잘 저장되어야 하기 때문에 getline이용</br>
 * ERROR : 공백이 모두 저장됨
     => 첫번째 파라미터에 std::cin >> std::ws로 앞의 공백을 모두 스킵해줌
-
+</details>
 ## [CPP01]
 ### ex00 BraiiiiiiinnnzzzZ
 zombie class를 만들고 생성자와 소멸자가 호출되는 떄를 알 수 있게 알맞은 출력물을 넣는다. 그 후 정적할당으로 zombie를 생성시키는 함수 하나, new 를 사용해서 동적할당으로 zombie를 생성하는 함수를 하나 만들어서 각각 zombie들의 생성, 소멸 타이밍을 확인한다. 정적할당은 해당 함수를 벗어날 때 소멸되나 동적할당으로 생성한 좀비는 직접 delete를 해줘야 소멸이 됨</br>
