@@ -8,6 +8,7 @@
 * STL is only allowed in CPP08
 * from CPP02 to CPP08, the classes must be designed in the Orthodox Canonical Form
 * function implementation put in a header file is not allowed
+<br>
 
 자세한 설명과 풀이는 아래 링크나 오른쪽 사이드 바를 이용해서 원하는 페이지에서 참고 <br>
 <br>
