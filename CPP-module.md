@@ -9,7 +9,7 @@
 * from CPP02 to CPP08, the classes must be designed in the Orthodox Canonical Form
 * function implementation put in a header file is not allowed
 
-아래 링크나 오른쪽 사이드 바를 이용해서 원하는 페이지로 이동 <br>
+자세한 설명과 풀이를 위해 아래 링크나 오른쪽 사이드 바를 이용해서 원하는 페이지로 이동 <br>
 <br>
 [CPP00](https://github.com/dimfrom42/CPP/wiki/CPP00) <br>
 <br>
