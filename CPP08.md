@@ -27,9 +27,9 @@ push, pop, front, back, size, empty, 생성자 제공
 벡터와 비슷하되, 값을 빼낼 때 가장 큰 값을 리턴<br>
 push, pop, top 제공
 
-참고 : http://soen.kr
-https://en.cppreference.com/w/
-https://cplusplus.com/
+참고 : http://soen.kr <br>
+https://en.cppreference.com/w/ <br>
+https://cplusplus.com/ <br>
 
 ### ex00 Easy find
 iterator
