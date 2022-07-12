@@ -32,6 +32,8 @@ https://en.cppreference.com/w/ <br>
 https://cplusplus.com/ <br>
 
 ### ex00 Easy find
-iterator
+찾고자 하는 값의 iterator를 리턴하는 easyfind 함수 구현하기 <br>
+함수 내부에서 이터레이터를 이용하는 find 함수를 사용.
+`InputIterator find (InputIterator first, InputIterator last, const T& val)`
 ### ex01 Span
 ### ex02 Mutated abomination
