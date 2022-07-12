@@ -33,7 +33,7 @@ https://cplusplus.com/ <br>
 
 ### ex00 Easy find
 찾고자 하는 값의 iterator를 리턴하는 easyfind 함수 구현하기 <br>
-반복자를 파라미터로 받는 find 함수를 사용. <br>
+반복자를 파라미터로 받는 find 함수를 사용해서 위치 찾고 범위 벗어날 경우 error throw<br>
 `InputIterator find (InputIterator first, InputIterator last, const T& val)`
 ### ex01 Span
 ### ex02 Mutated abomination
