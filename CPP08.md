@@ -40,5 +40,5 @@ unsigned int 값을 가지고 있는 int 범위 N개의 원소들을 가지고 �
 Span 클래스에 원소를 추가하는 addNumber() 함수, 원소들사이에 가장 작은 값의 차이를 리턴하는 shortestSpan(), 가장 큰 값의 차이를 리턴하는 longestSpan() 함수들을 클래스에 추가해야 하며 iterator 범위를 받아서 그 원소들을 한번에 추가하는 addNumber()함수도 오버로딩해야한다.
 ### ex02 Mutated abomination
 stack 컨테이너에는 iterable하지 않기 때문에 기존 stack 기능은 있으며 iterator까지 이용 가능한 stack인 MutantStack 클래스를 만들어보기<br>
-![image](https://user-images.githubusercontent.com/81025416/178742738-f4ed59ab-8988-4c05-88f9-116a1328fa82.png, width: 100)<br>
+![image](https://user-images.githubusercontent.com/81025416/178742738-f4ed59ab-8988-4c05-88f9-116a1328fa82.png)<br>
 stack에는 stack이 구성되는 container가 멤버변수로 들어있기 때문에 그 멤버변수의 iterator를 이용해서 mutantStack에서 begin(), end(), rbegin(), rend()를 구현했다.
