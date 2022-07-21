@@ -1,6 +1,6 @@
 
 ## [CPP02] </br>이 과제부터 모든 클래스가 Orthodox Canonical Form을 갖추고 있어야 한다
-### ex00 My First Class in Orthodox Canonical Class Form
+### ex00 My First Class in Orthodox Canonical Form
 Orthodox canonical class form(OCCF) 에 맞춰서 클래스를 만들어봄
 Orthodox Canonical form 은 클래스 내에 Default constructor, Copy constructor, Copy assignment operator, Destructor을 명시적으로 선언하는 것을 말한다. 클래스 객체에 포인터 또는 참조 형식이 있을 때, 깊은 복사 또는 얕은 복사를 비롯해 여러 잠재적 버그를 해결하는데 도움이 된다고 함
 ### ex01 Towards a more useful fixed-point numver class
